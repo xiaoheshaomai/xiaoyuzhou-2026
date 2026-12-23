@@ -56,20 +56,99 @@ dialog{padding:0;max-height:min(84dvh,840px);width:min(92%,650px);border:0;borde
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><linearGradient id="night" x2=".8" y2="1"><stop stop-color="#101115"/><stop offset=".4" stop-color="#465467"/><stop offset=".6" stop-color="#19202c"/><stop offset="1" stop-color="#101319"/></linearGradient><radialGradient id="shell" cx=".25" cy=".15" r=".89"><stop stop-color="#fff"/><stop offset=".55" stop-color="#e9f5ff"/><stop offset="1" stop-color="#92c7e0"/></radialGradient><linearGradient id="gold" x2=".7" y2="1"><stop stop-color="#ffed9f"/><stop offset=".4" stop-color="#ffd343"/><stop offset="1" stop-color="#ec9f19"/></linearGradient></defs></svg>
 <header><div class="wrap bar"><a href="#home" class="brand"><svg preserveAspectRatio="none" overflow="visible" width="72" height="59.956" viewBox="0 0 72 59.956" fill="none" xmlns="http://www.w3.org/2000/svg" display="block"><path d="M50.678 10.044c8.725-5.005 15.194-7.21 16.718-5.236M3.713 53.994c-1.48-1.916 2.03-7.349 8.687-14.232" stroke-width="4.148" stroke="#161517"/><ellipse cx="35.489" cy="30.149" rx="26.135" ry="25.943" fill="url(#paint0_linear_0_602)"/><path d="M67.395 4.808c2.543 3.293-9.65 16.973-27.236 30.555C22.573 48.946 6.255 57.286 3.712 53.993" stroke-width="4.148" stroke="#161517"/><defs><linearGradient id="paint0_linear_0_602" x1="35.489" y1="4.206" x2="35.489" y2="56.092" gradientUnits="userSpaceOnUse"><stop stop-color="#25B4E1"/><stop offset="1" stop-color="#98C8CD"/></linearGradient></defs></svg> 小宇宙<span>年度观察</span></a><div class="edition" aria-label="报告切换"><a href="#home" id="fullSwitch"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4" ry="9.5"/><path d="M2.5 12H21.5"/></svg>全盘</a><a href="#finance" id="finSwitch"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="3.3"><path d="M4 19v-5M9.4 19V9m5.2 10v-7M20 19V4"/></svg>财经</a></div><nav><a href="#home" class="on">年度概览</a><a href="#issues"><span class="navLong">选题</span>时间线</a><a href="#listens">热门单集</a><a href="#topics">话题分类</a><a href="#trends">搜索趋势</a><a href="#outlook">2027<span class="navLong"> 洞察</span></a></nav><button class="info" aria-label="关于报告" onclick="isFin()?financeAbout():about()"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9.5"/><path d="M12 11v6M12 7v2"/></svg>关于报告</button></div></header>
 <main id="allContent">
-<section class="hero" id="home"><div class="wrap"><h1><span class="year">2026<svg viewBox="0 0 58 50"><path d="M4 22v7m10-17v27m10-34v40m10-28v15m10-20v25m10-16v8" stroke="#16aed9" stroke-width="5" stroke-linecap="round"/></svg></span>站内热议话题</h1><p>与 2027 趋势洞察</p><div class="time"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="2" y="3.5" width="16" height="14.5" rx="3"/><path d="M6 1v5M14 1v5M2 8h16"/></svg><b>小宇宙全年搜索趋势</b> 2025.12 — 2026.12.09</div><div class="time"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="2" y="3.5" width="16" height="14.5" rx="3"/><path d="M6 1v5M14 1v5M2 8h16"/></svg><b>《宇宙漫游小报》共 17 期</b> 2026.04.20 — 2026.12.14</div><svg class="galaxy" viewBox="0 0 660 500" fill="none" aria-hidden="true">
+<section class="hero" id="home"><div class="wrap"><h1><span class="year">2026<svg viewBox="0 0 58 50"><path d="M4 22v7m10-17v27m10-34v40m10-28v15m10-20v25m10-16v8" stroke="#16aed9" stroke-width="5" stroke-linecap="round"/></svg></span>站内热议话题</h1><p>与 2027 趋势洞察</p><div class="time"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="2" y="3.5" width="16" height="14.5" rx="3"/><path d="M6 1v5M14 1v5M2 8h16"/></svg><b>小宇宙全年搜索趋势</b> 2025.12 — 2026.12.09</div><div class="time"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="2" y="3.5" width="16" height="14.5" rx="3"/><path d="M6 1v5M14 1v5M2 8h16"/></svg><b>《宇宙漫游小报》共 17 期</b> 2026.04.20 — 2026.12.14</div><div class="skyPanel" role="group" aria-label="五个年度关键词，选择气泡查看洞察与相关选题"><div class="keywordSky">
+<svg class="starDust" viewBox="0 0 700 500" fill="none" aria-hidden="true">
+<defs>
+<radialGradient id="satellite" cx=".28" cy=".25" r=".8"><stop stop-color="white"/><stop offset=".3" stop-color="#f6ffff"/><stop offset=".8" stop-color="#85c7dc"/><stop offset="1" stop-color="#d9f9ff"/></radialGradient>
+<path id="glint" d="M0 -1Q.08 -.13 .83 0Q.08 .13 0 1Q-.08 .13 -.83 0Q-.08 -.13 0 -1"/>
+</defs>
+<g stroke="white" stroke-width="1.9" opacity=".93">
+<ellipse cx="349" cy="249" rx="364" ry="132" transform="rotate(-24 349 249)"/>
+<ellipse cx="349" cy="249" rx="385" ry="157" transform="rotate(-24 349 249)" stroke-dasharray="1 8" stroke-linecap="round" stroke-width="3"/>
+<ellipse cx="347" cy="243" rx="320" ry="169" transform="rotate(23 347 243)" opacity=".74"/>
+<ellipse cx="345" cy="245" rx="223" ry="226" transform="rotate(-22 345 245)" stroke-width="1.5" stroke-dasharray="2 9"/>
+</g><use href="#glint" transform="translate(34 143) rotate(-8) scale(16)" fill="#142332"/><use href="#glint" transform="translate(63 122) rotate(8) scale(8)" fill="#fff"/><use href="#glint" transform="translate(240 208) rotate(2) scale(10)" fill="#fff"/><use href="#glint" transform="translate(256 62) rotate(8) scale(10)" fill="#fff"/><use href="#glint" transform="translate(455 48) rotate(15) scale(18)" fill="#142332"/><use href="#glint" transform="translate(467 72) rotate(2) scale(7)" fill="#fff"/><use href="#glint" transform="translate(654 177) rotate(9) scale(17)" fill="#142332"/><use href="#glint" transform="translate(673 152) rotate(-11) scale(9)" fill="#fff"/><use href="#glint" transform="translate(441 439) rotate(0) scale(15)" fill="#fff"/><use href="#glint" transform="translate(304 400) rotate(12) scale(9)" fill="#142332"/><use href="#glint" transform="translate(356 467) rotate(16) scale(12)" fill="#fff"/><use href="#glint" transform="translate(233 411) rotate(7) scale(13)" fill="#fff"/><use href="#glint" transform="translate(79 224) rotate(0) scale(10)" fill="#fff"/><use href="#glint" transform="translate(39 398) rotate(-4) scale(11)" fill="#142332"/><use href="#glint" transform="translate(290 119) rotate(5) scale(10)" fill="#fff"/><circle cx="31" cy="269" r="7" fill="url(#satellite)"/><circle cx="396" cy="82" r="8" fill="url(#satellite)"/><circle cx="467" cy="334" r="6" fill="url(#satellite)"/><circle cx="184" cy="451" r="8" fill="url(#satellite)"/><circle cx="655" cy="55" r="6" fill="url(#satellite)"/><circle cx="186" cy="220" r="4" fill="url(#satellite)"/><circle cx="657" cy="304" r="5" fill="url(#satellite)"/><g fill="#133044"><circle cx="121" cy="22" r="3.5"/><circle cx="463" cy="166" r="4"/><circle cx="265" cy="354" r="4.2"/><circle cx="610" cy="214" r="3.7"/></g></svg><button type="button" class="kwPlanet kwCore" data-topic="普通人" aria-label="查看年度关键词「普通人」的洞察和相关选题" onclick="openWord(0)" aria-haspopup="dialog"
+ style="--cx:49.4286%;--cy:47.4%;--size:35.4286%;--ink-planet:#0a2a3b;--letter:6.4286cqw;--delay:-0.00s;--period:6.0s">
+ <span class="kwRock"><svg aria-hidden="true" viewBox="-100 -100 200 200">
  <defs>
- <linearGradient id="sea" x2="0" y2="1"><stop stop-color="#25b4e1"/><stop offset=".68" stop-color="#53bfda"/><stop offset="1" stop-color="#98c8cd"/></linearGradient>
- <radialGradient id="vol" cx=".38" cy=".24" r=".8"><stop stop-color="white" stop-opacity=".33"/><stop offset=".54" stop-color="#2fb5de" stop-opacity="0"/><stop offset=".83" stop-color="#00749d" stop-opacity=".23"/><stop offset="1" stop-color="#d7fbf4" stop-opacity=".5"/></radialGradient>
- <radialGradient id="pearl" cx=".32" cy=".26" r=".78"><stop stop-color="#fff"/><stop offset=".52" stop-color="#efffff"/><stop offset=".86" stop-color="#9fd2dc"/><stop offset="1" stop-color="#d5f6f9"/></radialGradient>
- <filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".72" numOctaves="3" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter>
- <clipPath id="ball"><circle cx="326" cy="248" r="184"/></clipPath>
+ <radialGradient id="kw0" cx=".31" cy=".22" r=".81">
+ <stop stop-color="#e4ffff"/><stop offset=".23" stop-color="#98eafa"/><stop offset=".62" stop-color="#3cc2e7"/><stop offset=".87" stop-color="#1396c1"/><stop offset="1" stop-color="#94eef4"/>
+ </radialGradient>
+ <clipPath id="kwc0"><circle r="99"/></clipPath>
  </defs>
- <g transform="rotate(-25 326 248)" stroke="white" stroke-opacity=".85"><ellipse cx="326" cy="248" rx="344" ry="132"/><ellipse cx="326" cy="248" rx="390" ry="150" stroke-dasharray="2 7" stroke-width="2"/></g>
- <g transform="rotate(-34 326 248)"><path d="M34 248a292 54 0 0 1 584 0" stroke="#161517" stroke-width="17"/></g>
- <circle cx="326" cy="248" r="184" fill="url(#sea)"/><circle cx="326" cy="248" r="184" fill="url(#vol)"/><g clip-path="url(#ball)"><path transform="rotate(-34 326 248)" d="M34 272a292 54 0 0 0 584 0" stroke="#16728c" opacity=".2" stroke-width="11"/><rect width="640" height="500" filter="url(#grain)" opacity=".21" style="mix-blend-mode:soft-light"/></g>
- <g transform="rotate(-34 326 248)"><path d="M34 248a292 54 0 0 0 584 0" stroke="#161517" stroke-linecap="round" stroke-width="17"/></g>
- <circle cx="97" cy="342" r="8" fill="#161517"/><circle cx="546" cy="81" r="9" fill="white"/>
- <g class="moon"><circle cx="483" cy="416" r="36" fill="url(#pearl)"/><circle cx="175" cy="62" r="17" fill="url(#pearl)"/></g><path transform="translate(96 156) scale(19) rotate(12)" d="M0 -1Q.1 -.1 .85 0Q.1 .1 0 1Q-.1 .1 -.85 0Q-.1 -.1 0 -1" fill="#161517"/><path transform="translate(122 128) scale(8) rotate(12)" d="M0 -1Q.1 -.1 .85 0Q.1 .1 0 1Q-.1 .1 -.85 0Q-.1 -.1 0 -1" fill="white"/><path transform="translate(538 367) scale(15) rotate(-12)" d="M0 -1Q.1 -.1 .85 0Q.1 .1 0 1Q-.1 .1 -.85 0Q-.1 -.1 0 -1" fill="#161517"/><path transform="translate(569 341) scale(7) rotate(-5)" d="M0 -1Q.1 -.1 .85 0Q.1 .1 0 1Q-.1 .1 -.85 0Q-.1 -.1 0 -1" fill="white"/><path transform="translate(229 445) scale(12) rotate(0)" d="M0 -1Q.1 -.1 .85 0Q.1 .1 0 1Q-.1 .1 -.85 0Q-.1 -.1 0 -1" fill="white"/><path transform="translate(453 49) scale(9) rotate(2)" d="M0 -1Q.1 -.1 .85 0Q.1 .1 0 1Q-.1 .1 -.85 0Q-.1 -.1 0 -1" fill="white"/><path transform="translate(61 277) scale(9) rotate(0)" d="M0 -1Q.1 -.1 .85 0Q.1 .1 0 1Q-.1 .1 -.85 0Q-.1 -.1 0 -1" fill="white"/><circle cx="591" cy="228" r="4" fill="#161517"/><circle cx="200" cy="405" r="4" fill="white"/></svg></div></section>
+ <path d="M-141 0A141 53 0 0 1 141 0" transform="rotate(-23)" fill="none" stroke="#152230" stroke-width="9" stroke-linecap="round" />
+ <circle r="99" fill="url(#kw0)"/>
+ <g clip-path="url(#kwc0)"><path d="M-114 50Q-21 70 113 23" fill="none" stroke="#126a93" stroke-opacity=".22" stroke-width="8" transform="translate(0 13) rotate(-23)"/>
+ <path d="M-72 -40A79 79 0 0 1 -41 -72" stroke="#fff" stroke-opacity=".65" stroke-width="8" stroke-linecap="round" fill="none"/>
+ <circle cx="-26" cy="-78" r="4" fill="#fff" opacity=".67"/>
+ </g>
+ <path d="M-141 0A141 53 0 0 0 141 0" transform="rotate(-23)" fill="none" stroke="#152230" stroke-width="9" stroke-linecap="round" />
+ </svg><span>普通人</span></span></button><button type="button" class="kwPlanet " data-topic="算账" aria-label="查看年度关键词「算账」的洞察和相关选题" onclick="openWord(1)" aria-haspopup="dialog"
+ style="--cx:22.8571%;--cy:22.8%;--size:24.5714%;--ink-planet:#58300a;--letter:5.5714cqw;--delay:-0.93s;--period:6.7s">
+ <span class="kwRock"><svg aria-hidden="true" viewBox="-100 -100 200 200">
+ <defs>
+ <radialGradient id="kw1" cx=".31" cy=".22" r=".81">
+ <stop stop-color="#fffceb"/><stop offset=".23" stop-color="#fff1b8"/><stop offset=".62" stop-color="#ffd15a"/><stop offset=".87" stop-color="#f59c2b"/><stop offset="1" stop-color="#ffe5a6"/>
+ </radialGradient>
+ <clipPath id="kwc1"><circle r="99"/></clipPath>
+ </defs>
+
+ <circle r="99" fill="url(#kw1)"/>
+ <g clip-path="url(#kwc1)"><g transform="rotate(-18)" fill="none"><path d="M-127 14Q-29 97 115 39" stroke="#fff" stroke-opacity=".22" stroke-width="12"/><path d="M-112 38Q-28 104 112 58" stroke="#fff" stroke-opacity=".19" stroke-width="4"/><path d="M-111 -63Q-27 7 118 -59" stroke="#fff" stroke-opacity=".18" stroke-width="14"/></g>
+ <path d="M-72 -40A79 79 0 0 1 -41 -72" stroke="#fff" stroke-opacity=".65" stroke-width="8" stroke-linecap="round" fill="none"/>
+ <circle cx="-26" cy="-78" r="4" fill="#fff" opacity=".67"/>
+ </g>
+
+ </svg><span>算账</span></span></button><button type="button" class="kwPlanet " data-topic="边界" aria-label="查看年度关键词「边界」的洞察和相关选题" onclick="openWord(2)" aria-haspopup="dialog"
+ style="--cx:80.8571%;--cy:22.4%;--size:26.0000%;--ink-planet:#382468;--letter:5.5714cqw;--delay:-1.86s;--period:7.4s">
+ <span class="kwRock"><svg aria-hidden="true" viewBox="-100 -100 200 200">
+ <defs>
+ <radialGradient id="kw2" cx=".31" cy=".22" r=".81">
+ <stop stop-color="#fffbff"/><stop offset=".23" stop-color="#e9deff"/><stop offset=".62" stop-color="#bfa9ff"/><stop offset=".87" stop-color="#9875e7"/><stop offset="1" stop-color="#e2d4ff"/>
+ </radialGradient>
+ <clipPath id="kwc2"><circle r="99"/></clipPath>
+ </defs>
+ <path d="M-124 0A124 58 0 0 1 124 0" transform="rotate(17)" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" />
+ <circle r="99" fill="url(#kw2)"/>
+ <g clip-path="url(#kwc2)">
+ <path d="M-72 -40A79 79 0 0 1 -41 -72" stroke="#fff" stroke-opacity=".65" stroke-width="8" stroke-linecap="round" fill="none"/>
+ <circle cx="-26" cy="-78" r="4" fill="#fff" opacity=".67"/>
+ </g>
+ <path d="M-124 0A124 58 0 0 0 124 0" transform="rotate(17)" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" />
+ </svg><span>边界</span></span></button><button type="button" class="kwPlanet " data-topic="节点" aria-label="查看年度关键词「节点」的洞察和相关选题" onclick="openWord(3)" aria-haspopup="dialog"
+ style="--cx:19.0000%;--cy:68.8%;--size:23.7143%;--ink-planet:#11453c;--letter:5.4286cqw;--delay:-2.79s;--period:8.1s">
+ <span class="kwRock"><svg aria-hidden="true" viewBox="-100 -100 200 200">
+ <defs>
+ <radialGradient id="kw3" cx=".31" cy=".22" r=".81">
+ <stop stop-color="#fbfff0"/><stop offset=".23" stop-color="#cbf9e3"/><stop offset=".62" stop-color="#80e8c6"/><stop offset=".87" stop-color="#36b995"/><stop offset="1" stop-color="#bcfbdc"/>
+ </radialGradient>
+ <clipPath id="kwc3"><circle r="99"/></clipPath>
+ </defs>
+
+ <circle r="99" fill="url(#kw3)"/>
+ <g clip-path="url(#kwc3)"><g opacity=".19"><ellipse cx="-40" cy="57" rx="17" ry="12" transform="rotate(31 -40 57)" fill="currentColor"/><ellipse cx="-44" cy="53" rx="14" ry="9" transform="rotate(31 -44 53)" fill="white"/><circle cx="-13" cy="72" r="6" fill="white"/><ellipse cx="59" cy="-48" rx="9" ry="14" transform="rotate(-40 59 -48)" fill="white"/><circle cx="38" cy="-60" r="5" fill="white"/></g>
+ <path d="M-72 -40A79 79 0 0 1 -41 -72" stroke="#fff" stroke-opacity=".65" stroke-width="8" stroke-linecap="round" fill="none"/>
+ <circle cx="-26" cy="-78" r="4" fill="#fff" opacity=".67"/>
+ </g>
+
+ </svg><span>节点</span></span></button><button type="button" class="kwPlanet " data-topic="真实" aria-label="查看年度关键词「真实」的洞察和相关选题" onclick="openWord(4)" aria-haspopup="dialog"
+ style="--cx:77.0000%;--cy:73.0%;--size:28.8571%;--ink-planet:#5a2135;--letter:6.1429cqw;--delay:-3.72s;--period:6.0s">
+ <span class="kwRock"><svg aria-hidden="true" viewBox="-100 -100 200 200">
+ <defs>
+ <radialGradient id="kw4" cx=".31" cy=".22" r=".81">
+ <stop stop-color="#fff9ee"/><stop offset=".23" stop-color="#ffd8cf"/><stop offset=".62" stop-color="#ff98a3"/><stop offset=".87" stop-color="#e56480"/><stop offset="1" stop-color="#ffc6c2"/>
+ </radialGradient>
+ <clipPath id="kwc4"><circle r="99"/></clipPath>
+ </defs>
+
+ <circle r="99" fill="url(#kw4)"/>
+ <g clip-path="url(#kwc4)"><path d="M0 68C-39 41 -12 33 0 46C12 33 39 41 0 68Z" fill="white" opacity=".64"/>
+ <path d="M-72 -40A79 79 0 0 1 -41 -72" stroke="#fff" stroke-opacity=".65" stroke-width="8" stroke-linecap="round" fill="none"/>
+ <circle cx="-26" cy="-78" r="4" fill="#fff" opacity=".67"/>
+ </g>
+
+ </svg><span>真实</span></span></button></div>
+<span class="kwHint"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M8 8l5 13 2.5-5.5L21 13ZM3 3l1.5 1.5M9 1v3m-8 5h3M13 5l2-2M5 13l-2 2"/></svg><b>年度关键词</b><span>点击气泡查看洞察</span></span></div></div></section>
 <section id="issues" class="wrap nbPart">
   <div class="nbTitle"><h2>小报选题时间线</h2><span class="nbMeta">2026 年 4 月 20 日至 12 月 14 日</span></div>
   <p class="nbLead">从「看世界」到「过日子」，17 期选题的重心如何变化？</p>
@@ -212,6 +291,32 @@ function modal(title,html,i){
  if(!pop.open)pop.showModal();pop.scrollTop=0;pop.querySelector('.close').focus({preventScroll:true});
 }
 const nbRecords=[{"id": 0, "issue": 1, "issueDate": "2026-04-20", "theme": "战争中的普通人", "kind": "本期话题", "rank": 1, "show": "忽左忽右", "title": "386 战争中的日常生活：俄乌民间新观察2025", "plays": 179090, "date": "2025-02-18", "source": "编辑推荐", "url": ""}, {"id": 1, "issue": 1, "issueDate": "2026-04-20", "theme": "战争中的普通人", "kind": "本期话题", "rank": 2, "show": "声东击西", "title": "#378 塔利班关闭学校之后，阿富汗女孩的四年|中文版", "plays": 61378, "date": "2026-01-29", "source": "编辑推荐", "url": ""}, {"id": 2, "issue": 1, "issueDate": "2026-04-20", "theme": "战争中的普通人", "kind": "本期话题", "rank": 3, "show": "无穷之地", "title": "EP29 霍尔木兹海峡封锁之下，一个中国海员被困31天的故事", "plays": 57724, "date": "2026-04-08", "source": "编辑推荐", "url": ""}, {"id": 3, "issue": 2, "issueDate": "2026-05-06", "theme": "公共空间里的二手烟", "kind": "本期话题", "rank": 1, "show": "随机波动StochasticVolatility", "title": "【随机波动162】二手烟，从明朝飘来", "plays": 143417, "date": "2025-09-17", "source": "编辑推荐", "url": ""}, {"id": 4, "issue": 2, "issueDate": "2026-05-06", "theme": "公共空间里的二手烟", "kind": "本期话题", "rank": 2, "show": "严肃喧哗", "title": "347 劝阻吸烟是个人选择还是社会责任？全球无烟月报", "plays": 16743, "date": "2026-04-26", "source": "编辑推荐", "url": ""}, {"id": 5, "issue": 2, "issueDate": "2026-05-06", "theme": "公共空间里的二手烟", "kind": "本期话题", "rank": 3, "show": "不止于法", "title": "EP29：二手烟暴露的防范和维权指南", "plays": 15656, "date": "2025-03-24", "source": "编辑推荐", "url": ""}, {"id": 6, "issue": 3, "issueDate": "2026-05-18", "theme": "年报里的中国", "kind": "本期话题", "rank": 1, "show": "起朱楼宴宾客", "title": "165.年报季中的真实中国2026", "plays": 227774, "date": "2026-05-05", "source": "编辑推荐", "url": "https://www.xiaoyuzhoufm.com/episode/69f95053e05c0efcd6e2511b"}, {"id": 7, "issue": 3, "issueDate": "2026-05-18", "theme": "年报里的中国", "kind": "本期话题", "rank": 2, "show": "远行者与碎冰匠", "title": "E69.年报里的2025年：碳基需求彻底被硅基消费打败了吗？", "plays": 39958, "date": "2026-05-04", "source": "编辑推荐", "url": "https://www.xiaoyuzhoufm.com/episode/69f8deade05c0efcd6e051ee"}, {"id": 8, "issue": 3, "issueDate": "2026-05-18", "theme": "年报里的中国", "kind": "本期话题", "rank": 3, "show": "迪谈盖论", "title": "盘点各大运动公司25年财报数字里的关键信息！(上)｜EP103", "plays": 24381, "date": "2026-05-04", "source": "编辑推荐", "url": ""}, {"id": 9, "issue": 4, "issueDate": "2026-06-01", "theme": "追踪德国华人迷奸案", "kind": "本期话题", "rank": 1, "show": "雾海旅人", "title": "SP08 在德华人男性Telegram群组有组织迷奸案：“应该感到羞耻的是他们！！”", "plays": 96666, "date": "2026-05-24", "source": "编辑推荐", "url": ""}, {"id": 10, "issue": 4, "issueDate": "2026-06-01", "theme": "追踪德国华人迷奸案", "kind": "本期话题", "rank": 2, "show": "不合时宜", "title": "在德国法庭见证华人迷奸案的审判，我感到一种集体的愤怒", "plays": 39016, "date": "2026-05-28", "source": "编辑推荐", "url": ""}, {"id": 11, "issue": 4, "issueDate": "2026-06-01", "theme": "追踪德国华人迷奸案", "kind": "本期话题", "rank": 3, "show": "好风天The Good Wind", "title": "好风夜话10 | 对话邹镇豪案记者：“我想让他知道，中国女人在审视你”", "plays": 7240, "date": "2025-09-13", "source": "编辑推荐", "url": ""}, {"id": 12, "issue": 5, "issueDate": "2026-06-15", "theme": "普通小孩的志愿填报指南", "kind": "本期话题", "rank": 1, "show": "家长先疯", "title": "054.高考志愿填报指南：从不亏分的填报策略，到拍脑袋的专业选择，普通家庭离选对专业到底有多远？", "plays": 24647, "date": "2026-06-09", "source": "编辑推荐", "url": ""}, {"id": 13, "issue": 5, "issueDate": "2026-06-15", "theme": "普通小孩的志愿填报指南", "kind": "本期话题", "rank": 2, "show": "人在井底", "title": "Ep.44 18岁填的志愿，30岁的简历分水岭：聊聊\"第一学历\"这道职场暗题", "plays": 16811, "date": "2026-06-10", "source": "编辑推荐", "url": ""}, {"id": 14, "issue": 6, "issueDate": "2026-06-29", "theme": "马斯克的野心", "kind": "本期话题", "rank": 1, "show": "保持偏见", "title": "No.18 科技狂徒马斯克（上）：火箭与梦想，我的征途是星辰大海", "plays": 74662, "date": "2024-11-29", "source": "编辑推荐", "url": ""}, {"id": 15, "issue": 6, "issueDate": "2026-06-29", "theme": "马斯克的野心", "kind": "本期话题", "rank": 2, "show": "硅谷101", "title": "E122｜聊聊《马斯克传》：硅谷大佬们的恩怨情仇与内心世界", "plays": 57071, "date": "2023-09-14", "source": "编辑推荐", "url": ""}, {"id": 16, "issue": 6, "issueDate": "2026-06-29", "theme": "马斯克的野心", "kind": "本期话题", "rank": 3, "show": "远行者与碎冰匠", "title": "E76：复盘马特估——马斯克是人类新的上帝吗？", "plays": 17165, "date": "2026-06-22", "source": "编辑推荐", "url": "https://www.xiaoyuzhoufm.com/episode/6a3901ad2e335a35a807635b"}, {"id": 17, "issue": 7, "issueDate": "2026-07-13", "theme": "我不管，我要过夏天（极端高温）", "kind": "本期话题", "rank": 1, "show": "跨海电波", "title": "Re_美的如何用一款产品拯救德国人的夏天？", "plays": 46388, "date": "2026-07-01", "source": "编辑推荐", "url": ""}, {"id": 18, "issue": 7, "issueDate": "2026-07-13", "theme": "我不管，我要过夏天（极端高温）", "kind": "本期话题", "rank": 2, "show": "路径依赖", "title": "25 热浪炙烤，贸易梗塞，焦虑欧洲与她的「水深火热」", "plays": 23367, "date": "2026-07-05", "source": "编辑推荐", "url": ""}, {"id": 19, "issue": 7, "issueDate": "2026-07-13", "theme": "我不管，我要过夏天（极端高温）", "kind": "本期话题", "rank": 3, "show": "TIANYU2FM — 对谈未知领域", "title": "E122. 极端天气面前，人类社会有多脆弱？聊聊气候变化与农业 ft. 刘君言博士、王昊研究员", "plays": 22279, "date": "2025-05-07", "source": "编辑推荐", "url": ""}, {"id": 20, "issue": 8, "issueDate": "2026-07-27", "theme": "走近动物保护", "kind": "本期话题", "rank": 1, "show": "掰头掰头", "title": "178：为了更弱小的生命，我们绝不将世界拱手相让", "plays": 18080, "date": "2026-07-14", "source": "编辑推荐", "url": ""}, {"id": 21, "issue": 8, "issueDate": "2026-07-27", "theme": "走近动物保护", "kind": "本期话题", "rank": 2, "show": "鼓腹而游", "title": "040｜动物凶猛", "plays": 14941, "date": "2024-08-21", "source": "同题补充", "url": ""}, {"id": 22, "issue": 8, "issueDate": "2026-07-27", "theme": "走近动物保护", "kind": "本期话题", "rank": 3, "show": "脆弱世界", "title": "面向动物，对抗绝望", "plays": 3666, "date": "2024-06-21", "source": "同题补充", "url": ""}, {"id": 23, "issue": 9, "issueDate": "2026-08-10", "theme": "《奥德赛》幕后", "kind": "本期话题", "rank": 1, "show": "独树不成林", "title": "采访诺兰：你是西方文明黄昏时代的吟游诗人吗？", "plays": 302732, "date": "2026-07-31", "source": "编辑推荐", "url": ""}, {"id": 24, "issue": 9, "issueDate": "2026-08-10", "theme": "《奥德赛》幕后", "kind": "本期话题", "rank": 2, "show": "热可可", "title": "26. 《奥德赛》讲了什么？诺兰改了什么？古典学界在吵什么？", "plays": 126312, "date": "2026-08-05", "source": "编辑推荐", "url": ""}, {"id": 25, "issue": 9, "issueDate": "2026-08-10", "theme": "《奥德赛》幕后", "kind": "本期话题", "rank": 3, "show": "边角聊", "title": "187 为什么求婚者们必须死？125分钟走进荷马史诗《奥德赛》", "plays": 100690, "date": "2026-07-16", "source": "编辑推荐", "url": ""}, {"id": 26, "issue": 10, "issueDate": "2026-08-24", "theme": "具身智能下一步", "kind": "本期话题", "rank": 1, "show": "卫诗婕｜漫谈Light the Star", "title": "83.宇树上市：王兴兴的「幸运」，投资人的「教训」｜对谈宇树早期投资人、初心资本田江川", "plays": 41541, "date": "2026-08-19", "source": "编辑推荐", "url": ""}, {"id": 27, "issue": 10, "issueDate": "2026-08-24", "theme": "具身智能下一步", "kind": "本期话题", "rank": 2, "show": "What's Next｜科技早知道", "title": "宇树上市震荡，机器人商业化还需要更大的想象力｜S10E26", "plays": 23571, "date": "2026-08-21", "source": "编辑推荐", "url": ""}, {"id": 28, "issue": 10, "issueDate": "2026-08-24", "theme": "具身智能下一步", "kind": "本期话题", "rank": 3, "show": "信号与噪声", "title": "E12.高阳：会思考的芦苇，会行动的机器｜北坡计划", "plays": 9616, "date": "2026-04-08", "source": "编辑推荐", "url": ""}, {"id": 29, "issue": 11, "issueDate": "2026-09-07", "theme": "纪念草间弥生", "kind": "本期话题", "rank": 1, "show": "温柔人类 GentleHuman", "title": "草间弥生：精神病院、波点和AI | 温柔人类EP.42", "plays": 7140, "date": "2026-08-29", "source": "同题补充", "url": ""}, {"id": 30, "issue": 11, "issueDate": "2026-09-07", "theme": "纪念草间弥生", "kind": "本期话题", "rank": 2, "show": "艺术折叠", "title": "再见了，波点女王：草间弥生的成就与争议", "plays": 3173, "date": "2026-08-27", "source": "编辑推荐", "url": ""}, {"id": 31, "issue": 11, "issueDate": "2026-09-07", "theme": "纪念草间弥生", "kind": "本期话题", "rank": 3, "show": "商业茶泡饭", "title": "08. 草间弥生，不是她奔赴商业，是商业主动走入她的艺术世界", "plays": 914, "date": "2026-09-02", "source": "同题补充", "url": ""}, {"id": 32, "issue": 12, "issueDate": "2026-09-21", "theme": "开学急救包", "kind": "本期话题", "rank": 1, "show": "轻刀快马", "title": "106.听11位大学生聊聊自己大学四年最大的遗憾", "plays": 225435, "date": "2025-06-18", "source": "编辑推荐", "url": ""}, {"id": 33, "issue": 12, "issueDate": "2026-09-21", "theme": "开学急救包", "kind": "本期话题", "rank": 2, "show": "女孩如此So She Is", "title": "vol.39 《发现你的天赋》：不问“怎么改变自己”，去思考“如何发挥自己”", "plays": 32298, "date": "2026-09-14", "source": "编辑推荐", "url": ""}, {"id": 34, "issue": 12, "issueDate": "2026-09-21", "theme": "开学急救包", "kind": "本期话题", "rank": 3, "show": "二十闲谈", "title": "Ep32｜真正的休息，是抛开一切；真正的行动，是先迈出第一步", "plays": 6485, "date": "2026-09-13", "source": "编辑推荐", "url": ""}, {"id": 35, "issue": 13, "issueDate": "2026-10-19", "theme": "诺贝尔奖解读", "kind": "本期话题", "rank": 1, "show": "万物生长FM", "title": "今年诺奖颁给光遗传学，怎么发现的，有什么用？E.248", "plays": 24165, "date": "2026-10-05", "source": "编辑推荐", "url": ""}, {"id": 36, "issue": 13, "issueDate": "2026-10-19", "theme": "诺贝尔奖解读", "kind": "本期话题", "rank": 2, "show": "严肃喧哗", "title": "406 诺奖安妮·卡森《爱欲苦甜》：为什么得不到的永远在骚动？", "plays": 20877, "date": "2026-10-09", "source": "编辑推荐", "url": ""}, {"id": 37, "issue": 13, "issueDate": "2026-10-19", "theme": "诺贝尔奖解读", "kind": "本期话题", "rank": 3, "show": "知无不言QA", "title": "解读诺贝尔奖：南极冰下接粒子，神经安装光控门", "plays": 17988, "date": "2026-10-08", "source": "编辑推荐", "url": ""}, {"id": 38, "issue": 14, "issueDate": "2026-11-02", "theme": "纯过日子人", "kind": "本期话题", "rank": 1, "show": "知行小酒馆", "title": "E255 从「大结果」到「大红果」：你还相信越努力越幸运吗？", "plays": 605805, "date": "2026-10-23", "source": "编辑推荐", "url": "https://www.xiaoyuzhoufm.com/episode/6adb068cc96c8942ec110ee1"}, {"id": 39, "issue": 14, "issueDate": "2026-11-02", "theme": "纯过日子人", "kind": "本期话题", "rank": 2, "show": "肥话连篇", "title": "想当纯过日子人，结果被自己蠢笑了…｜VOL.246", "plays": 348151, "date": "2026-10-25", "source": "编辑推荐", "url": ""}, {"id": 40, "issue": 14, "issueDate": "2026-11-02", "theme": "纯过日子人", "kind": "本期话题", "rank": 3, "show": "搞钱女孩", "title": "纯过日子人致富指南：不买房、攒本金、复利别断、戒掉攀比！", "plays": 259468, "date": "2026-10-21", "source": "编辑推荐", "url": ""}, {"id": 41, "issue": 15, "issueDate": "2026-11-16", "theme": "你有没有和朋友分过手", "kind": "本期话题", "rank": 1, "show": "燕外之意", "title": "燕外之意｜我画地为牢啊厉娜", "plays": 355138, "date": "2026-11-09", "source": "编辑推荐", "url": ""}, {"id": 42, "issue": 15, "issueDate": "2026-11-16", "theme": "你有没有和朋友分过手", "kind": "本期话题", "rank": 2, "show": "小畅翻牌｜开小灶", "title": "E73.许飞｜拿到“年少成名”剧本的我提前领了盒饭", "plays": 59554, "date": "2024-06-13", "source": "编辑推荐", "url": ""}, {"id": 43, "issue": 15, "issueDate": "2026-11-16", "theme": "你有没有和朋友分过手", "kind": "本期话题", "rank": 3, "show": "音乐进化论 MusicEvolution", "title": "Ep57.画地为牢之外，重新认识音乐人许飞", "plays": 34867, "date": "2026-11-07", "source": "编辑推荐", "url": ""}, {"id": 44, "issue": 16, "issueDate": "2026-11-30", "theme": "黄仁勋的11天去留史（游戏盛世里的地震）", "kind": "本期话题", "rank": 1, "show": "晚点聊 LateTalk", "title": "188: 黄仁勋闪电离职之后：英伟达、AI 基建、中美竞争和算力江湖", "plays": 165919, "date": "2026-11-15", "source": "编辑推荐", "url": ""}, {"id": 45, "issue": 16, "issueDate": "2026-11-30", "theme": "黄仁勋的11天去留史（游戏盛世里的地震）", "kind": "本期话题", "rank": 2, "show": "安全出口FM", "title": "黄仁勋出局事件始末｜三大案例拆解！公司到底能管你多少私生活？", "plays": 127091, "date": "2026-11-14", "source": "编辑推荐", "url": ""}, {"id": 46, "issue": 16, "issueDate": "2026-11-30", "theme": "黄仁勋的11天去留史（游戏盛世里的地震）", "kind": "本期话题", "rank": 3, "show": "路径依赖", "title": "39 黄仁勋突围", "plays": 60291, "date": "2026-11-24", "source": "编辑推荐", "url": ""}, {"id": 47, "issue": 17, "issueDate": "2026-12-14", "theme": "巴菲特谢幕", "kind": "巴菲特线·平台同题", "rank": 1, "show": "知行小酒馆", "title": "E251 对话方言：你相信的是价值投资，还是巴菲特的造富神话？", "plays": 273198, "date": "2026-09-11", "source": "平台同题补充", "url": "https://www.xiaoyuzhoufm.com/episode/6aa37bcd492687f6aad83995"}, {"id": 48, "issue": 17, "issueDate": "2026-12-14", "theme": "巴菲特谢幕", "kind": "巴菲特线·平台同题", "rank": 2, "show": "知行小酒馆", "title": "E261 在今天，重听巴菲特：传奇收益背后的模型、系统与选择", "plays": 252619, "date": "2026-12-02", "source": "平台同题补充", "url": "https://www.xiaoyuzhoufm.com/episode/6b10050a8b841ef58e5127c2"}, {"id": 49, "issue": 17, "issueDate": "2026-12-14", "theme": "巴菲特谢幕", "kind": "巴菲特线·平台同题", "rank": 3, "show": "梵高MoneyTalk", "title": "巴菲特褪“股神”光环人生谢幕 黄仁勋背“叛国”指控陷最大困境", "plays": 18859, "date": "2026-12-06", "source": "平台同题补充", "url": "https://www.xiaoyuzhoufm.com/episode/6b1462c88b841ef58e563b3e"}, {"id": 50, "issue": 17, "issueDate": "2026-12-14", "theme": "巴菲特谢幕", "kind": "正文热议·梁杰财线", "rank": 1, "show": "黑猫侦探社", "title": "华人的命也是命！梁杰财案背后的美国残酷真相（S4E28加更）", "plays": 135929, "date": "2026-12-10", "source": "编辑推荐", "url": ""}, {"id": 51, "issue": 17, "issueDate": "2026-12-14", "theme": "巴菲特谢幕", "kind": "正文热议·梁杰财线", "rank": 2, "show": "加州101", "title": "梁杰财之死，Zootopia之外", "plays": 68615, "date": "2026-12-09", "source": "编辑推荐", "url": ""}, {"id": 52, "issue": 17, "issueDate": "2026-12-14", "theme": "巴菲特谢幕", "kind": "正文热议·梁杰财线", "rank": 3, "show": "随机波动StochasticVolatility", "title": "【随机波动184】梁杰财之死", "plays": 44939, "date": "2026-12-18", "source": "同题补充", "url": ""}];
+const annualWords=[
+ {name:'普通人',tone:'#d9f5fc',headline:'大事发生时，普通人怎么办？',
+  paragraphs:['战争里，被困在海峡的海员怎么生活？酷暑中，普通人怎么保护自己？到了高考和开学季，同一个问题又变成了选专业、学着独立生活。','下半年，听众也在听别人怎么过日子。第 14 期「纯过日子人」里，知行小酒馆聊努力与回报，累计播放超过 60 万次。肥话连篇讲自己的生活趣事，累计播放 34.8 万次。'],refs:[1,7,14]},
+ {name:'算账',tone:'#fff1ce',headline:'聊 AI，开始追问谁出钱、谁做决定',
+  paragraphs:['从罗福莉的长访谈，到 SpaceX 的招股书和马斯克的商业计划，科技播客开始把技术、资金和人放在一起讲。','聊具身智能时，问题是机器人能卖给谁。聊黄仁勋的去留时，讨论又转向董事会的权力、企业合规，以及公司对个人生活能管到哪里。'],refs:[6,10,16]},
+ {name:'边界',tone:'#eee7ff',headline:'公共空间里，谁的选择影响了别人？',
+  paragraphs:['在公共场所吸烟，旁人可不可以劝阻？花钱赎狗是在救助动物，还是在鼓励下一次伤害？从二手烟到动物保护，听众都能从自己的经历谈起。','围绕德国华人迷奸案、隐私权和梁杰财案的讨论，又把边界问题带到法庭和公共舆论中。小报也推荐了罪案类付费单集，给复杂案件留下更长的讲述时间。'],refs:[2,4,8,17]},
+ {name:'节点',tone:'#dff9ee',headline:'有些话题，可以在热点到来前准备好',
+  paragraphs:['高考后要填志愿，开学时要适应新生活，毕业前要找工作。从开学季到秋招，再到诺奖和戏剧节，读者关心的问题常常跟着日历走。','《宇宙漫游小报》通常隔周周一发布。筹备 2027 年选题时，可以提前两到四周约好嘉宾，等听众最需要答案的时候发布。'],refs:[5,12,13]},
+ {name:'真实',tone:'#ffe6eb',headline:'听一个人讲自己经历过的事',
+  paragraphs:['燕外之意聊许飞和厉娜的重逢，肥话连篇讲生活里的糗事，独树不成林让诺兰自己讲《奥德赛》。三条单集的累计播放量都超过了 30 万次。','小报的「宇宙回响站」也会刊登听众评论。主播讲完一个故事，听众再写下自己的经历，这样的来回回应了「真实」这个年度词。'],refs:[9,14,15]}
+];
+function openWord(index){
+ const w=annualWords[index],next=(index+1)%annualWords.length;
+ const related=w.refs.map(i=>`<button class="kwRef" onclick="wordIssue(${index},${i})"><span>小报第 ${nbNum(i)} 期</span><b>${nbEsc(eps[i-1][0])}</b>${nbArrow}</button>`).join('');
+ modal(w.name,`<div class="wordCopy"><h3>${w.headline}</h3>${w.paragraphs.map(p=>'<p>'+p+'</p>').join('')}<h4>相关选题</h4>${related}<div class="kwPager"><span>${nbNum(index+1)} / 05</span><button onclick="openWord(${next})">${next?'下一个':'回到第一个'}关键词 · ${annualWords[next].name} →</button></div></div>`,-1);
+ const head=pop.querySelector('.intro');
+ head.style.background=w.tone;
+ head.classList.add('wordIntro');
+ head.querySelector('.modalTitle').insertAdjacentHTML('beforeend','<span>2026 年度关键词</span>');
+}
+function wordIssue(index,i){
+ goToIssue(i);
+ pop.querySelector('.intro').insertAdjacentHTML('afterbegin',`<button class="kwReturn" onclick="openWord(${index})">← 返回年度关键词「${annualWords[index].name}」</button>`);
+}
+
 function about(){modal('关于这份报告','<p>本页结合小宇宙全年站内搜索趋势和编辑部发布的 17 期《宇宙漫游小报》。页面上的期号对应 2026 年 4 月 20 日至 12 月 14 日发布的各期小报。时间线保留原报告的选题和要点，话题分类还包括当期的其他讨论。</p><h3>热门单集怎么选？</h3><p>本页按逐期明细收录 47 档播客的 53 条单集，其中 45 条为编辑推荐，另有 8 条是同题补充。原报告另提到 52 条有播放数据的推荐单集，与逐期明细的范围不同。</p><p>播放量来自单集公开页，统计至 2026 年 12 月 23 日。累计播放超过一万次时，以万为单位显示到小数点后一位，省略更小的位数。排序使用原数值。</p><h3>搜索趋势怎么看？</h3><p>从 2025 年 12 月起，按月比较平均每天的搜索量。2026 年 12 月只统计了 1 至 9 日。搜索量会受平台推荐影响，不能直接当作收听人数。</p><h3>资料说明</h3><p>选题和内容要点按原报告呈现，涉及的人物和事件未另行核实。本页由研究资料整理而成，非小宇宙官方发布。</p>',-1)}
 function nbPlays(n){
  n=Number(String(n).replaceAll(',',''));
@@ -620,5 +725,45 @@ dialog:has(.nbEntry) .close{position:sticky;float:right;z-index:1;margin-right:1
  .nbBrowse{padding:14px 11px}.nbOrder{font-size:.73rem}.nbPlan>div{padding:10px 8px;font-size:.8rem}
 }
 
+
+</style><style>
+#home .wrap{min-height:clamp(450px,37.5vw,556px)}
+.skyPanel{position:absolute;width:56%;max-width:673px;top:50%;right:-2.4%;transform:translateY(-50%);display:flex;flex-direction:column;align-items:center;z-index:2;isolation:isolate}
+.keywordSky{position:relative;width:100%;aspect-ratio:7/5;container-type:inline-size}
+.starDust{width:100%;height:100%;position:absolute;inset:0;pointer-events:none;overflow:visible}
+.kwPlanet{position:absolute;top:var(--cy);left:var(--cx);transform:translate(-50%,-50%);width:var(--size);aspect-ratio:1;border-radius:50%;transition:transform .23s ease;z-index:1;overflow:visible;color:var(--ink-planet);outline-offset:8px}
+.kwPlanet .kwRock{position:absolute;inset:0;display:grid;place-items:center;border-radius:50%;animation:driftWord var(--period) ease-in-out var(--delay) infinite;filter:drop-shadow(0 10px 12px #20435522)}
+.kwRock svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible;pointer-events:none}
+.kwRock>span{position:relative;z-index:2;color:var(--ink-planet);font-size:clamp(16px,2.9vw,39px);font-size:var(--letter);font-weight:700;letter-spacing:.01em;line-height:1.25;text-shadow:0 1px 2px #fff3}
+.kwCore .kwRock>span{transform:translateY(-16%);letter-spacing:-.03em}
+@keyframes driftWord{0%,100%{transform:translateY(-1.6%)}50%{transform:translateY(1.7%)}}
+@media(hover:hover){.kwPlanet:hover{transform:translate(-50%,-50%) scale(1.075);z-index:3}.kwPlanet:hover .kwRock{filter:drop-shadow(0 10px 16px #22557738);animation-play-state:paused}}
+.kwPlanet:active{transform:translate(-50%,-50%) scale(.98)}
+.kwPlanet:focus-visible{outline:3px solid #0a7189;z-index:3}
+.kwHint{display:flex;justify-content:center;align-items:center;color:#395867;font-size:.94rem;gap:7px;line-height:1.3;margin-top:-4px}
+.kwHint b{font-weight:600;color:#173f4b}
+.kwHint span{padding-left:11px;margin-left:4px;border-left:1px solid #4f889778}
+.wordIntro .modalTitle{flex-wrap:wrap;gap:6px 16px;align-items:baseline}
+.wordIntro .modalTitle h2{font-weight:680;font-size:2rem}
+.wordIntro .modalTitle span{font-size:.92rem;color:#455b64;font-weight:550}
+.panel .wordCopy h3{margin:0;font-size:clamp(1.16rem,1.72vw,1.43rem);line-height:1.55}
+.panel .wordCopy p{font-size:1rem;line-height:1.85;margin:12px 0 0;color:#314a54}
+.wordCopy h4{font-size:1rem;margin:24px 0 7px;color:#415d66}
+.kwRef{display:grid;width:100%;grid-template-columns:105px minmax(0,1fr) 18px;gap:8px;align-items:center;text-align:left;padding:14px 0;line-height:1.55;border-top:1px solid var(--line)}
+.kwRef span{font-size:.86rem;color:#00728c}
+.kwRef b{font-weight:560;font-size:1rem}
+.kwRef svg{color:#4c6e7b}
+.kwRef:hover{color:#067997;background:#f6fbfd}
+.kwPager{display:flex;align-items:center;justify-content:space-between;margin-top:16px;gap:6px}
+.kwPager span{color:#596f7a;font-size:.9rem;font-variant-numeric:tabular-nums}
+.kwPager button,.kwReturn{font-size:.92rem;font-weight:550;color:#006782;border-radius:30px}
+.kwPager button{padding:10px 16px;background:#ebf7fa}
+.kwReturn{margin-bottom:14px}
+#popup:has(.wordCopy) .close{position:sticky;float:right;top:14px;margin:0 15px 0 -54px;z-index:1}
+@media(max-width:1050px){.skyPanel{width:55.5%;right:-3%}#home .wrap{min-height:420px}.kwHint{font-size:.86rem}}
+@media(max-width:860px){#home .wrap{min-height:375px}.skyPanel{width:54%;right:-4%}.kwHint{font-size:.81rem}}
+@media(min-width:651px) and (max-width:750px){.skyPanel{width:52%;right:-4.8%}#home .time{font-size:.73rem;grid-template-columns:15px 11.7em auto;gap:3px}}
+@media(max-width:650px){#home .wrap{min-height:auto;padding-top:27px;padding-bottom:23px}.skyPanel{position:relative;right:auto;top:auto;width:104%;max-width:467px;transform:none;align-self:center;margin-top:8px}.kwHint{margin-top:0;font-size:.81rem}.kwHint svg{width:15px}.kwPlanet .kwRock{filter:drop-shadow(0 6px 7px #21405121)}.kwRef{grid-template-columns:87px minmax(0,1fr) 15px;gap:5px;padding:12px 0}.kwRef b{font-size:.93rem}.kwRef span{font-size:.79rem}.panel .wordCopy p{font-size:.96rem;line-height:1.8}.kwPager button{font-size:.86rem;padding:9px 12px}.wordIntro .modalTitle h2{font-size:1.64rem}.wordIntro .modalTitle span{font-size:.83rem}}
+@media(prefers-reduced-motion:reduce){.kwPlanet .kwRock{animation:none}}
 
 </style></body></html>
